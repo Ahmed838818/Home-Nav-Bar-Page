@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Section(1)</title>
+  <link rel="stylesheet" href="home stlye.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <header>
+    <img src="logo.png" alt="logo">
+
+<nav class=>
+<ul class="nav-links">
+
+
+<li><a href="#home" id="home">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#products">Products</a></li>
+<li><a href="#about">About</a></li>
+
+</ul>
+<i id="fasfa" class="fas fa-bars"></i>
+</nav>
+</header>
+
+
+  <section class="home" id="home">
+    <div class="home-container">
+      <h1>Hi ! It's <span>Ahmed !</span> </h1>
+
+      <p>Welcome To My Website !</p>
+      <a class="btn-serv" id="btn-serv" href="#services">About Me</a>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i> </a>
+        <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i> </a>
+        <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i> </a>
+        <a href="https://www.linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i> </a>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <script>
+    const menu = document.querySelector('#fasfa');
+    const navLinks = document.querySelector('.nav-links');
+
+    menu.addEventListener('click', () => {
+      navLinks.classList.toggle('active-menu');
+    });
+  </script>
+</body>
+
+</html>
